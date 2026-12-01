@@ -1,26 +1,21 @@
-# 他人仓库与大文件，不上传，需要时按版本锁重新下载
-02_feetech/
-03_official/
-04_alternatives/
-05_vendor/
-06_voice/
-# 作者工作副本，不随本机整理仓库提交
-/07_upstream/*/
-01_mechanical/cad_v2.2/
-01_mechanical/releases_v2.2/
-90_sources/archives/
+# 大体积机械 CAD、镜像、模型与原生仿真二进制（本地保留，不上传 Git）
+02_cad/cad_v2.2/
+03_assets/
 
-# 来源不明或有许可限制的文件
-Microduck上手指南-V2.pdf
+# 独立上游作者仓库与第三方参考仓库
+/04_upstream/*/
+/90_archive/xiaozhi_linux_rs/
 
-# 办公软件临时文件
+# 实机调试大视频（本地保留，不上传 GitHub）
+调试记录/*.mp4
+调试记录/*.mov
+调试记录/*.mkv
+调试记录/*.avi
+
+# 办公与 CAD 临时锁文件
 ~$*
 
-# Archived references and pre-organization backup
-/90_archive/references/
-/90_archive/before_20261110.zip
-
-# 本地演示服务：保留源码，忽略解释器、运行状态和日志
+# 本地自启网页服务：仅提交源码，忽略独立 Python、运行状态与日志
 /08_local_web/python/
 /08_local_web/state/
 /08_local_web/duckfs/
